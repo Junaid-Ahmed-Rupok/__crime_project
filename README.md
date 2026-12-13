@@ -338,8 +338,8 @@ joblib>=1.3.0
 ### Local Execution
 
 ```bash
-git clone https://github.com/yourusername/dhaka-crime-classification.git
-cd dhaka-crime-classification
+git clone https://github.com/Junaid-Ahmed-Rupok/__crime_project.git
+cd __crime_project
 
 # Update the dataset path in Cell 2:
 # df = pd.read_csv("path/to/crime_dataset.csv")
@@ -454,7 +454,7 @@ If you use this work, please cite:
   author    = {[Sarder Junaid Ahmed]},
   year      = {2025},
   note      = {Dhaka Metropolitan Crime Dataset, 3000 incidents, 6 crime types},
-  url       = {https://github.com/yourusername/dhaka-crime-classification}
+  url       = {https://github.com/Junaid-Ahmed-Rupok/__crime_project}
 }
 ```
 
